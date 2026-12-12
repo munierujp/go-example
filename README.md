@@ -2,5 +2,5 @@
 Example of Go
 
 ```sh
-$ go run main.go
+go run main.go
 ```
